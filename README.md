@@ -17,3 +17,4 @@ CNF:
 1.Aplicația trebuie să raspundă în mai puțin de 2 secunde
 2.Aplicația trebuie să protejeze datele utilizatorului
 3.Aplicația trebuie să fie user-friendly, cu un UI minimalistic
+https://www.figma.com/design/C8vLxrAusGfoQme6RAaqCU/Untitled?node-id=0-1&t=29NKkv5KrSCBoMf3-1
