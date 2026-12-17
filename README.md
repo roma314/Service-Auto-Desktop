@@ -17,4 +17,8 @@ CNF:
 1.Aplicația trebuie să raspundă în mai puțin de 2 secunde
 2.Aplicația trebuie să protejeze datele utilizatorului
 3.Aplicația trebuie să fie user-friendly, cu un UI minimalistic
+Primul ecran reprezină starea comenzii
+Al doilea ecran reprezinta o fereastră în care utilizatorul poate adăuga o comandă nouă
+în al treilea ecran utilizatorul poate calcula costul serviciilor
+În ultiuml ecran este reprezentat SDLC și cerințele funcșionale/nefuncționale
 https://www.figma.com/design/C8vLxrAusGfoQme6RAaqCU/Untitled?node-id=0-1&t=29NKkv5KrSCBoMf3-1
